@@ -151,7 +151,7 @@ const products = [
     "amazonUrl": "https://link.amazon/B09mJpZwC"
   },
   {
-    "id": 167,
+    "id": 169 ,
     "name": "Short Kurthi",
     "category": "women",
     "subcategory": "kurthi",
@@ -160,7 +160,7 @@ const products = [
     "amazonUrl": "https://link.amazon/B0iPkAUZy"
   },
   {
-    "id": 168,
+    "id": 170,
     "name": "Short Kurthi",
     "category": "women",
     "subcategory": "kurthi",
@@ -169,7 +169,43 @@ const products = [
     "amazonUrl": "https://link.amazon/B0iayEtLi"
   },
   {
-    "id": 170,
+    "id": 168,
+    "name": "Short Kurthi",
+    "category": "women",
+    "subcategory": "kurthi",
+    "image": "/products/women/women-per.png",
+    "price": "₹ 199",
+    "amazonUrl": "https://link.amazon/B07kdiAjN"
+  },
+  {
+    "id": 172,
+    "name": "Short Kurthi",
+    "category": "women",
+    "subcategory": "kurthi",
+    "image": "/products/women/women-box.png",
+    "price": "₹ 230",
+    "amazonUrl": "https://link.amazon/B0j55Za9H"
+  },
+  {
+    "id": 171,
+    "name": "Short Kurthi",
+    "category": "women",
+    "subcategory": "kurthi",
+    "image": "/products/women/women-yell.png",
+    "price": "₹ 199",
+    "amazonUrl": "https://link.amazon/B07LfwuLe"
+  },
+  {
+    "id": 167,
+    "name": "Short Kurthi",
+    "category": "women",
+    "subcategory": "kurthi",
+    "image": "/products/women/women-sleev.png",
+    "price": "₹ 179",
+    "amazonUrl": "https://link.amazon/B06dwBiKr"
+  },
+  {
+    "id": 174,
     "name": "Party wear",
     "category": "women",
     "subcategory": "western",

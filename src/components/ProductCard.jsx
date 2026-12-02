@@ -95,10 +95,10 @@ export default function ProductCard({ product }) {
             {name}
           </h3>
 
-          <p className="tiora-card-tag">
+          {/* <p className="tiora-card-tag">
             {styleTag}
           </p>
-            <p >{price}</p>
+            <p >{price}</p> */}
 
            
           {/* Black Rounded Pill CTA Button */}

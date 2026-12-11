@@ -79,8 +79,8 @@ export default function ProductCard({ product }) {
             src={image}
             alt={name || 'Fashion Product'}
             className="tiora-card-image"
-            loading="eager"
-            fetchpriority="high"
+            loading="lazy"
+            decoding="async"
             onError={(e) => {
               e.currentTarget.onerror = null;
               e.currentTarget.style.backgroundColor = '#EFE9E2';

@@ -180,14 +180,15 @@ export default function HeroCarousel({ onNavigate }) {
               </div>
 
               {/* Right Fashion Model Image */}
-              <div className="tiora-hero-image-wrap">
+             <div className="tiora-hero-image-wrap">
                 <img
                   src={slide.image}
                   alt={slide.imageAlt}
                   className="tiora-hero-image"
                   style={{ objectPosition: slide.imgPosition }}
-                  loading="eager"
-                  fetchpriority="high"
+                  loading={index === 0 ? "eager" : "lazy"}
+                  fetchPriority={index === 0 ? "high" : "auto"}
+                  decoding="async"
                 />
               </div>
             </div>

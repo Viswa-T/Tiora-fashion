@@ -20,7 +20,7 @@ const products = [
     "name": "Pleated A-Line Mini Skirt",
     "category": "women",
     "subcategory": "skirts",
-    "image": "/products/women/women-001.jpg",
+    "image": "/products-webp/women/women-001.webp",
     "price": "₹ 699",
     "amazonUrl": "https://link.amazon/B0cC4BY12"
   },
@@ -29,7 +29,7 @@ const products = [
     "name": "Relaxed Fit Casual Top",
     "category": "women",
     "subcategory": "tops",
-    "image": "/products/women/women-002.jpg",
+    "image": "/products-webp/women/women-002.webp",
     "price": "₹ 479",
     "amazonUrl": "https://link.amazon/B043nwj8v"
   },
@@ -38,7 +38,7 @@ const products = [
     "name": "BodyCon dress",
     "category": "women",
     "subcategory": "western",
-    "image": "/products/women/women-llp.jpg",
+    "image": "/products-webp/women/women-llp.webp",
     "price": "₹ 429",
     "amazonUrl": "https://link.amazon/B0hedjQ49"
   },
@@ -47,7 +47,7 @@ const products = [
     "name": "BodyCon dress",
     "category": "women",
     "subcategory": "western",
-    "image": "/products/women/women-poi.jpg",
+    "image": "/products-webp/women/women-poi.webp",
     "price": "₹ 369",
     "amazonUrl": "https://link.amazon/B0hGDQ4eR"
   },
@@ -56,7 +56,7 @@ const products = [
     "name": "Backless dress",
     "category": "western",
     "subcategory": "skirts",
-    "image": "/products/women/uio.jpg",
+    "image": "/products-webp/women/uio.webp",
     "price": "₹ 336",
     "amazonUrl": "https://link.amazon/B0bqi5aMX"
   },
@@ -65,7 +65,7 @@ const products = [
     "name": "BodyCon dress",
     "category": "women",
     "subcategory": "western",
-    "image": "/products/women/women-78.png",
+    "image": "/products-webp/women/women-78.webp",
     "price": "₹ 455",
     "amazonUrl": "https://link.amazon/B01tNnUe0"
   },
@@ -74,7 +74,7 @@ const products = [
     "name": "BodyCon dress",
     "category": "women",
     "subcategory": "western",
-    "image": "/products/women/women-lop.jpg",
+    "image": "/products-webp/women/women-lop.webp",
     "price": "₹ 430",
     "amazonUrl": "https://link.amazon/B04E06GRs"
   },
@@ -83,7 +83,7 @@ const products = [
     "name": "BodyCon dress",
     "category": "women",
     "subcategory": "western",
-    "image": "/products/women/women-red.jpg",
+    "image": "/products-webp/women/women-red.webp",
     "price": "₹ 899",
     "amazonUrl": "https://link.amazon/B05gHeep9"
   },
@@ -92,7 +92,7 @@ const products = [
     "name": "Relaxed Fit Casual Top",
     "category": "women",
     "subcategory": "tops",
-    "image": "/products/women/women-love.jpg",
+    "image": "/products-webp/women/women-love.webp",
     "price": "₹ 336",
     "amazonUrl": "https://link.amazon/B0hB4kqev"
   },
@@ -101,7 +101,7 @@ const products = [
     "name": "Ribbed Knit Fitted T-Shirt",
     "category": "women",
     "subcategory": "t-shirts",
-    "image": "/products/women/women-003.jpg",
+    "image": "/products-webp/women/women-003.webp",
     "price": "₹ 349",
     "amazonUrl": "https://link.amazon/B06PvR4A5"
   },
@@ -110,7 +110,7 @@ const products = [
     "name": "Cropped Casual Denim Jacket",
     "category": "women",
     "subcategory": "jackets",
-    "image": "/products/women/women-004.jpg",
+    "image": "/products-webp/women/women-004.webp",
     "price": "₹ 999",
     "amazonUrl": "https://link.amazon/B09CN665V"
   },
@@ -119,7 +119,7 @@ const products = [
     "name": "Short Kurthi",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-ppp.png",
+    "image": "/products-webp/women/women-ppp.webp",
     "price": "₹ 179",
     "amazonUrl": "https://link.amazon/B0gbX8WIj"
   },
@@ -128,7 +128,7 @@ const products = [
     "name": "Short Kurthi",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-oiu.png",
+    "image": "/products-webp/women/women-oiu.webp",
     "price": "₹ 179",
     "amazonUrl": "https://link.amazon/B0dIvYMuZ"
   },
@@ -137,7 +137,7 @@ const products = [
     "name": "Sleeveless Kurthi",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-sl.png",
+    "image": "/products-webp/women/women-sl.webp",
     "price": "₹ 279",
     "amazonUrl": "https://link.amazon/B0aakGKbv"
   },
@@ -146,7 +146,7 @@ const products = [
     "name": "Short Kurthi",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-r.png",
+    "image": "/products-webp/women/women-r.webp",
     "price": "₹ 179",
     "amazonUrl": "https://link.amazon/B09mJpZwC"
   },
@@ -155,7 +155,7 @@ const products = [
     "name": "Short Kurthi",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-lpi.png",
+    "image": "/products-webp/women/women-lpi.webp",
     "price": "₹ 179",
     "amazonUrl": "https://link.amazon/B0iPkAUZy"
   },
@@ -164,7 +164,7 @@ const products = [
     "name": "Short Kurthi",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-bow.png",
+    "image": "/products-webp/women/women-bow.webp",
     "price": "₹ 179",
     "amazonUrl": "https://link.amazon/B0iayEtLi"
   },
@@ -173,7 +173,7 @@ const products = [
     "name": "Short Kurthi",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-per.png",
+    "image": "/products-webp/women/women-per.webp",
     "price": "₹ 199",
     "amazonUrl": "https://link.amazon/B07kdiAjN"
   },
@@ -182,7 +182,7 @@ const products = [
     "name": "Short Kurthi",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-box.png",
+    "image": "/products-webp/women/women-box.webp",
     "price": "₹ 230",
     "amazonUrl": "https://link.amazon/B0j55Za9H"
   },
@@ -191,7 +191,7 @@ const products = [
     "name": "Short Kurthi",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-yell.png",
+    "image": "/products-webp/women/women-yell.webp",
     "price": "₹ 199",
     "amazonUrl": "https://link.amazon/B07LfwuLe"
   },
@@ -200,7 +200,7 @@ const products = [
     "name": "Short Kurthi",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-sleev.png",
+    "image": "/products-webp/women/women-sleev.webp",
     "price": "₹ 179",
     "amazonUrl": "https://link.amazon/B06dwBiKr"
   },
@@ -209,7 +209,7 @@ const products = [
     "name": "Party wear",
     "category": "women",
     "subcategory": "western",
-    "image": "/products/women/women-off.jpg",
+    "image": "/products-webp/women/women-off.webp",
     "price": "₹ 409",
     "amazonUrl": "https://link.amazon/B0advtuIt"
   },
@@ -218,7 +218,7 @@ const products = [
     "name": "Party wear",
     "category": "women",
     "subcategory": "western",
-    "image": "/products/women/women-pip.jpg",
+    "image": "/products-webp/women/women-pip.webp",
     "price": "₹ 421",
     "amazonUrl": "https://link.amazon/B0f50kv8u"
   },
@@ -227,7 +227,7 @@ const products = [
     "name": "Party wear",
     "category": "women",
     "subcategory": "western",
-    "image": "/products/women/women-kut.jpg",
+    "image": "/products-webp/women/women-kut.webp",
     "price": "₹ 999",
     "amazonUrl": "https://link.amazon/B0aqVk20z"
   },
@@ -236,7 +236,7 @@ const products = [
     "name": "Bodycon Fit",
     "category": "women",
     "subcategory": "western",
-    "image": "/products/women/women-full.jpg",
+    "image": "/products-webp/women/women-full.webp",
     "price": "₹ 409",
     "amazonUrl": "https://link.amazon/B0dHCaael"
   },
@@ -245,7 +245,7 @@ const products = [
     "name": "Casual Top",
     "category": "women",
     "subcategory": "tops",
-    "image": "/products/women/women-top.png",
+    "image": "/products-webp/women/women-top.webp",
     "price": "₹ 249",
     "amazonUrl": "https://link.amazon/B0dUxWMnb"
   },
@@ -254,7 +254,7 @@ const products = [
     "name": "Bodycon Fit",
     "category": "women",
     "subcategory": "western",
-    "image": "/products/women/womwn-dot.jpg",
+    "image": "/products-webp/women/womwn-dot.webp",
     "price": "₹ 499",
     "amazonUrl": "https://link.amazon/B0a7jdWlg"
   },
@@ -263,7 +263,7 @@ const products = [
     "name": "Casual Top",
     "category": "women",
     "subcategory": "tops",
-    "image": "/products/women/women-one.jpg",
+    "image": "/products-webp/women/women-one.webp",
     "price": "₹ 309",
     "amazonUrl": "https://link.amazon/B0htINXHU"
   },
@@ -272,7 +272,7 @@ const products = [
     "name": "Casual Top",
     "category": "women",
     "subcategory": "western",
-    "image": "/products/women/womwn-red.jpg",
+    "image": "/products-webp/women/womwn-red.webp",
     "price": "₹ 350",
     "amazonUrl": "https://link.amazon/B0amkXBTO"
   },
@@ -281,7 +281,7 @@ const products = [
     "name": "Cropped Casual Denim Jacket",
     "category": "women",
     "subcategory": "jackets",
-    "image": "/products/women/women-005.jpg",
+    "image": "/products-webp/women/women-005.webp",
     "price": "₹ 899",
     "amazonUrl": "https://link.amazon/B04RkW6lC"
   },
@@ -290,7 +290,7 @@ const products = [
     "name": "Lightweight Casual Linen Jacket",
     "category": "women",
     "subcategory": "jackets",
-    "image": "/products/women/women-006.jpg",
+    "image": "/products-webp/women/women-006.webp",
     "price": "₹ 849",
     "amazonUrl": "https://link.amazon/B08FEeKot"
   },
@@ -299,7 +299,7 @@ const products = [
     "name": "Pleated A-Line Midi Skirt",
     "category": "women",
     "subcategory": "skirts",
-    "image": "/products/women/women-007.jpg",
+    "image": "/products-webp/women/women-007.webp",
     "price": "₹ 729",
     "amazonUrl": "https://link.amazon/B07sWwMHl"
   },
@@ -308,7 +308,7 @@ const products = [
     "name": "Embroidered Flared Midi Skirt",
     "category": "women",
     "subcategory": "skirts",
-    "image": "/products/women/women-008.jpg",
+    "image": "/products-webp/women/women-008.webp",
     "price": "₹ 899",
     "amazonUrl": "https://link.amazon/B0dtrFQzX"
   },
@@ -317,7 +317,7 @@ const products = [
     "name": "Cropped Utility Casual Skirt",
     "category": "women",
     "subcategory": "skirts",
-    "image": "/products/women/women-009.jpg",
+    "image": "/products-webp/women/women-009.webp",
     "price": "₹ 399",
     "amazonUrl": "https://link.amazon/B0i5LVDgu"
   },
@@ -326,7 +326,7 @@ const products = [
     "name": "Minimalist Structured Mini Skirt",
     "category": "women",
     "subcategory": "skirts",
-    "image": "/products/women/women-010.jpg",
+    "image": "/products-webp/women/women-010.webp",
     "price": "₹ 799",
     "amazonUrl": "https://link.amazon/B04Qyyngw"
   },
@@ -335,7 +335,7 @@ const products = [
     "name": "Boxy Striped Cotton Jeans",
     "category": "women",
     "subcategory": "jeans",
-    "image": "/products/women/women-011.jpg",
+    "image": "/products-webp/women/women-011.webp",
     "price": "₹ 729",
     "amazonUrl": "https://link.amazon/B0hDsVZI3"
   },
@@ -344,7 +344,7 @@ const products = [
     "name": "High-Waist Relaxed Fit Jeans",
     "category": "women",
     "subcategory": "jeans",
-    "image": "/products/women/women-012.jpg",
+    "image": "/products-webp/women/women-012.webp",
     "price": "₹ 749",
     "amazonUrl": "https://link.amazon/B024MGpJd"
   },
@@ -353,7 +353,7 @@ const products = [
     "name": "Relaxed Fit Casual Shirt",
     "category": "women",
     "subcategory": "shirts",
-    "image": "/products/women/women-013.jpg",
+    "image": "/products-webp/women/women-013.webp",
     "price": "₹ 749",
     "amazonUrl": "https://link.amazon/B02erTHba"
   },
@@ -362,7 +362,7 @@ const products = [
     "name": "Chunky Knit Oversized Shirt",
     "category": "women",
     "subcategory": "shirts",
-    "image": "/products/women/women-014.jpg",
+    "image": "/products-webp/women/women-014.webp",
     "price": "₹ 824",
     "amazonUrl": "https://link.amazon/B0aT2bYhc"
   },
@@ -371,7 +371,7 @@ const products = [
     "name": "Boho Chiffon Printed Shirt",
     "category": "women",
     "subcategory": "shirts",
-    "image": "/products/women/women-015.jpg",
+    "image": "/products-webp/women/women-015.webp",
     "price": "₹ 749",
     "amazonUrl": "https://link.amazon/B04vSaV34"
   },
@@ -380,7 +380,7 @@ const products = [
     "name": "Casual Denim Oversized Shirt",
     "category": "women",
     "subcategory": "shirts",
-    "image": "/products/women/women-016.jpg",
+    "image": "/products-webp/women/women-016.webp",
     "price": "₹ 864",
     "amazonUrl": "https://link.amazon/B04ybRA0e"
   },
@@ -389,7 +389,7 @@ const products = [
     "name": "Relaxed Fit Graphic T-Shirt",
     "category": "women",
     "subcategory": "t-shirts",
-    "image": "/products/women/women-017.jpg",
+    "image": "/products-webp/women/women-017.webp",
     "price": "₹ 349",
     "amazonUrl": "https://link.amazon/B04vhdBzx"
   },
@@ -398,7 +398,7 @@ const products = [
     "name": "Oversized Casual Cotton T-Shirt",
     "category": "women",
     "subcategory": "t-shirts",
-    "image": "/products/women/women-018.jpg",
+    "image": "/products-webp/women/women-018.webp",
     "price": "₹ 399",
     "amazonUrl": "https://link.amazon/B034KKG2V"
   },
@@ -407,7 +407,7 @@ const products = [
     "name": "Vintage Wash Fitted T-Shirt",
     "category": "women",
     "subcategory": "t-shirts",
-    "image": "/products/women/women-019.jpg",
+    "image": "/products-webp/women/women-019.webp",
     "price": "₹ 949",
     "amazonUrl": "https://link.amazon/B06Gh27Gq"
   },
@@ -416,7 +416,7 @@ const products = [
     "name": "Cropped Ribbed Everyday T-Shirt",
     "category": "women",
     "subcategory": "t-shirts",
-    "image": "/products/women/women-020.jpg",
+    "image": "/products-webp/women/women-020.webp",
     "price": "₹ 1,199",
     "amazonUrl": "https://link.amazon/B0eX7bwoZ"
   },
@@ -425,7 +425,7 @@ const products = [
     "name": "Classic Oversized Streetwear T-Shirt",
     "category": "women",
     "subcategory": "t-shirts",
-    "image": "/products/women/women-021.jpg",
+    "image": "/products-webp/women/women-021.webp",
     "price": "₹ 399",
     "amazonUrl": "https://link.amazon/B02rwxNOe"
   },
@@ -434,7 +434,7 @@ const products = [
     "name": "Minimal Casual Crew Neck T-Shirt",
     "category": "women",
     "subcategory": "t-shirts",
-    "image": "/products/women/women-022.jpg",
+    "image": "/products-webp/women/women-022.webp",
     "price": "₹ 399",
     "amazonUrl": "https://link.amazon/B05aTtIE8"
   },
@@ -443,7 +443,7 @@ const products = [
     "name": "Relaxed Drop-Shoulder T-Shirt",
     "category": "women",
     "subcategory": "t-shirts",
-    "image": "/products/women/women-023.jpg",
+    "image": "/products-webp/women/women-023.webp",
     "price": "₹ 399",
     "amazonUrl": "https://link.amazon/B0ic5bLnn"
   },
@@ -452,7 +452,7 @@ const products = [
     "name": "Relaxed Fit Cotton Graphic T-Shirt",
     "category": "women",
     "subcategory": "t-shirts",
-    "image": "/products/women/women-024.jpg",
+    "image": "/products-webp/women/women-024.webp",
     "price": "₹ 260",
     "amazonUrl": "https://link.amazon/B0gVNBpwc"
   },
@@ -461,7 +461,7 @@ const products = [
     "name": "High-Waist Wide-Leg Denim Jeans",
     "category": "women",
     "subcategory": "jeans",
-    "image": "/products/women/women-025.jpg",
+    "image": "/products-webp/women/women-025.webp",
     "price": "₹ 645",
     "amazonUrl": "https://link.amazon/B085B7LtN"
   },
@@ -470,7 +470,7 @@ const products = [
     "name": "Relaxed Straight Fit Washed Jeans",
     "category": "women",
     "subcategory": "jeans",
-    "image": "/products/women/women-026.jpg",
+    "image": "/products-webp/women/women-026.webp",
     "price": "₹ 640",
     "amazonUrl": "https://link.amazon/B0guNAN29"
   },
@@ -479,16 +479,16 @@ const products = [
     "name": "Oversized Relaxed Fit Casual Shirt",
     "category": "women",
     "subcategory": "shirts",
-    "image": "/products/women/women-027.jpg",
+    "image": "/products-webp/women/women-027.webp",
     "price": "₹ 499",
     "amazonUrl": "https://link.amazon/B05IfbsGf"
   },
-  {
+    {
     "id": 325,
     "name": "Classic Striped Cotton Shirt",
     "category": "women",
     "subcategory": "shirts",
-    "image": "/products/women/women-028.jpg",
+    "image": "/products-webp/women/women-028.webp",
     "price": "₹ 499",
     "amazonUrl": "https://link.amazon/B093Ug24M"
   },
@@ -497,7 +497,7 @@ const products = [
     "name": "Relaxed Button-Down Casual Shirt",
     "category": "women",
     "subcategory": "shirts",
-    "image": "/products/women/women-029.jpg",
+    "image": "/products-webp/women/women-029.webp",
     "price": "₹ 499",
     "amazonUrl": "https://link.amazon/B04TltwTW"
   },
@@ -506,7 +506,7 @@ const products = [
     "name": "Cropped Oversized Everyday Shirt",
     "category": "women",
     "subcategory": "shirts",
-    "image": "/products/women/women-030.jpg",
+    "image": "/products-webp/women/women-030.webp",
     "price": "₹ 499",
     "amazonUrl": "https://link.amazon/B0gf18dU2"
   },
@@ -515,7 +515,7 @@ const products = [
     "name": "Floral Print Relaxed Fit Shirt",
     "category": "women",
     "subcategory": "shirts",
-    "image": "/products/women/women-031.jpg",
+    "image": "/products-webp/women/women-031.webp",
     "price": "₹ 499",
     "amazonUrl": "https://link.amazon/B02TSmjLr"
   },
@@ -524,7 +524,7 @@ const products = [
     "name": "Minimal Linen Blend Casual Shirt",
     "category": "women",
     "subcategory": "shirts",
-    "image": "/products/women/women-032.jpg",
+    "image": "/products-webp/women/women-032.webp",
     "price": "₹ 479",
     "amazonUrl": "https://link.amazon/B0ertbnIF"
   },
@@ -533,7 +533,7 @@ const products = [
     "name": "Ribbed Fitted Casual Top",
     "category": "women",
     "subcategory": "tops",
-    "image": "/products/women/women-033.jpg",
+    "image": "/products-webp/women/women-033.webp",
     "price": "₹ 448",
     "amazonUrl": "https://link.amazon/B02qVFn0r"
   },
@@ -542,7 +542,7 @@ const products = [
     "name": "Cropped Textured Everyday Top",
     "category": "women",
     "subcategory": "tops",
-    "image": "/products/women/women-034.jpg",
+    "image": "/products-webp/women/women-034.webp",
     "price": "₹ 448",
     "amazonUrl": "https://link.amazon/B0dvcE7Qb"
   },
@@ -551,7 +551,7 @@ const products = [
     "name": "Relaxed Straight Fit Casual Pants",
     "category": "women",
     "subcategory": "pants",
-    "image": "/products/women/women-035.jpg",
+    "image": "/products-webp/women/women-035.webp",
     "price": "₹ 999",
     "amazonUrl": "https://link.amazon/B0ebcPBd0"
   },
@@ -560,7 +560,7 @@ const products = [
     "name": "Relaxed Straight Fit Casual Pants",
     "category": "women",
     "subcategory": "pants",
-    "image": "/products/women/women-036.jpg",
+    "image": "/products-webp/women/women-036.webp",
     "price": "₹ 999",
     "amazonUrl": "https://link.amazon/B05P6IAsg"
   },
@@ -569,7 +569,7 @@ const products = [
     "name": "Relaxed Straight Fit Casual Pants",
     "category": "women",
     "subcategory": "pants",
-    "image": "/products/women/women-037.jpg",
+    "image": "/products-webp/women/women-037.webp",
     "price": "₹ 739",
     "amazonUrl": "https://link.amazon/B0jhqnK4O"
   },
@@ -578,7 +578,7 @@ const products = [
     "name": "Relaxed Straight Fit Casual Pants",
     "category": "women",
     "subcategory": "pants",
-    "image": "/products/women/women-038.jpg",
+    "image": "/products-webp/women/women-038.webp",
     "price": "₹ 689",
     "amazonUrl": "https://link.amazon/B07bUjS55"
   },
@@ -587,7 +587,7 @@ const products = [
     "name": "Minimal Ribbed Crop Top",
     "category": "women",
     "subcategory": "tops",
-    "image": "/products/women/women-039.jpg",
+    "image": "/products-webp/women/women-039.webp",
     "price": "₹ 698",
     "amazonUrl": "https://link.amazon/B0bjn2v1n"
   },
@@ -596,7 +596,7 @@ const products = [
     "name": "Oversized Vintage Wash T-Shirt",
     "category": "women",
     "subcategory": "t-shirts",
-    "image": "/products/women/women-040.jpg",
+    "image": "/products-webp/women/women-040.webp",
     "price": "₹ 399",
     "amazonUrl": "https://link.amazon/B048LIZib"
   },
@@ -605,7 +605,7 @@ const products = [
     "name": "Classic Oversized Cotton T-Shirt",
     "category": "women",
     "subcategory": "t-shirts",
-    "image": "/products/women/women-050.jpg",
+    "image": "/products-webp/women/women-050.webp",
     "price": "₹ 1,099",
     "amazonUrl": "https://link.amazon/B08inkb27"
   },
@@ -614,7 +614,7 @@ const products = [
     "name": "Cropped Ribbed Casual T-Shirt",
     "category": "women",
     "subcategory": "t-shirts",
-    "image": "/products/women/women-051.jpg",
+    "image": "/products-webp/women/women-051.webp",
     "price": "₹ 389",
     "amazonUrl": "https://link.amazon/B0j6m5Zrk"
   },
@@ -623,7 +623,7 @@ const products = [
     "name": "Relaxed Graphic Streetwear T-Shirt",
     "category": "women",
     "subcategory": "t-shirts",
-    "image": "/products/women/women-052.jpg",
+    "image": "/products-webp/women/women-052.webp",
     "price": "₹ 349",
     "amazonUrl": "https://link.amazon/B0cnerl0T"
   },
@@ -632,7 +632,7 @@ const products = [
     "name": "Slim Fit Everyday Cotton T-Shirt",
     "category": "women",
     "subcategory": "t-shirts",
-    "image": "/products/women/women-053.jpg",
+    "image": "/products-webp/women/women-053.webp",
     "price": "₹ 299",
     "amazonUrl": "https://link.amazon/B0fa5Ntpu"
   },
@@ -641,7 +641,7 @@ const products = [
     "name": "Boxy Fit Minimal Crew Neck T-Shirt",
     "category": "women",
     "subcategory": "t-shirts",
-    "image": "/products/women/women-054.jpg",
+    "image": "/products-webp/women/women-054.webp",
     "price": "₹ 279",
     "amazonUrl": "https://link.amazon/B07rsKAtu"
   },
@@ -650,7 +650,7 @@ const products = [
     "name": "Elegant Ribbed Fitted Top",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-055.jpg",
+    "image": "/products-webp/women/women-055.webp",
     "price": "₹ 399",
     "amazonUrl": "https://link.amazon/B09n5Zyl6"
   },
@@ -659,7 +659,7 @@ const products = [
     "name": "Cropped Textured Casual Top",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-056.jpg",
+    "image": "/products-webp/women/women-056.webp",
     "price": "₹ 399",
     "amazonUrl": "https://link.amazon/B0d66tuls"
   },
@@ -668,7 +668,7 @@ const products = [
     "name": "Relaxed Fit Printed Top",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-057.jpg",
+    "image": "/products-webp/women/women-057.webp",
     "price": "₹ 949",
     "amazonUrl": "https://link.amazon/B07VygcIp"
   },
@@ -677,7 +677,7 @@ const products = [
     "name": "Minimalist Sleeveless Casual Top",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-058.jpg",
+    "image": "/products-webp/women/women-058.webp",
     "price": "₹ 499",
     "amazonUrl": "https://link.amazon/B09Wp73II"
   },
@@ -686,7 +686,7 @@ const products = [
     "name": "Ribbed Fitted Everyday Top",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-059.jpg",
+    "image": "/products-webp/women/women-059.webp",
     "price": "₹ 299",
     "amazonUrl": "https://link.amazon/B0dU9oZ35"
   },
@@ -695,7 +695,7 @@ const products = [
     "name": "Cropped Textured Casual Top",
     "category": "women",
     "subcategory": "kurthi",
-    "image": "/products/women/women-060.jpg",
+    "image": "/products-webp/women/women-060.webp",
     "price": "₹ 299",
     "amazonUrl": "https://link.amazon/B07GmaTBA"
   },
@@ -704,7 +704,7 @@ const products = [
     "name": "Cropped Utility Denim Jacket",
     "category": "women",
     "subcategory": "jackets",
-    "image": "/products/women/women-062.jpg",
+    "image": "/products-webp/women/women-062.webp",
     "price": "₹ 1,499",
     "amazonUrl": "https://link.amazon/B0iBis7wZ"
   },
@@ -713,7 +713,7 @@ const products = [
     "name": "Oversized Washed Denim Jacket",
     "category": "women",
     "subcategory": "jackets",
-    "image": "/products/women/women-063.jpg",
+    "image": "/products-webp/women/women-063.webp",
     "price": "₹ 525",
     "amazonUrl": "https://link.amazon/B06W0UFm8"
   },
@@ -722,7 +722,7 @@ const products = [
     "name": "Classic Relaxed Fit Casual Jacket",
     "category": "women",
     "subcategory": "jackets",
-    "image": "/products/women/women-064.jpg",
+    "image": "/products-webp/women/women-064.webp",
     "price": "₹ 1,599",
     "amazonUrl": "https://link.amazon/B0g4myBM0"
   },
@@ -731,7 +731,7 @@ const products = [
     "name": "Minimal Quilted Casual Jacket",
     "category": "women",
     "subcategory": "jackets",
-    "image": "/products/women/women-065.jpg",
+    "image": "/products-webp/women/women-065.webp",
     "price": "₹ 525",
     "amazonUrl": "https://link.amazon/B0gSmjhaq"
   },
@@ -740,7 +740,7 @@ const products = [
     "name": "Vintage Cropped Casual Jacket",
     "category": "women",
     "subcategory": "jackets",
-    "image": "/products/women/women-066.jpg",
+    "image": "/products-webp/women/women-066.webp",
     "price": "₹ 519",
     "amazonUrl": "https://link.amazon/B00oNXDy3"
   },
@@ -764,7 +764,7 @@ const products = [
   "name": "Red Striped Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-000.png",
+  "image": "/products-webp/men/men-000.webp",
   "price": "₹ 398",
   "amazonUrl": "https://link.amazon/B0fJQPfzf"
 },
@@ -773,7 +773,7 @@ const products = [
   "name": "Tan Striped Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-9899.png",
+  "image": "/products-webp/men/men-9899.webp",
   "price": "₹ 398",
   "amazonUrl": "https://link.amazon/B01A99fn9"
 },
@@ -782,7 +782,7 @@ const products = [
   "name": "Relaxed Fit Denim Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-003.png",
+  "image": "/products-webp/men/men-003.webp",
   "price": "₹ 499",
   "amazonUrl": "https://link.amazon/B024tyEds"
 },
@@ -791,7 +791,7 @@ const products = [
   "name": "Black Striped Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-exp.png",
+  "image": "/products-webp/men/men-exp.webp",
   "price": "₹ 577",
   "amazonUrl": "https://link.amazon/B04fJuFg4"
 },
@@ -800,7 +800,7 @@ const products = [
   "name": "Blue Striped Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-0004.png",
+  "image": "/products-webp/men/men-0004.webp",
   "price": "₹ 398",
   "amazonUrl": "https://link.amazon/B06kNPhkh"
 },
@@ -809,7 +809,7 @@ const products = [
   "name": "Party Wear Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-600.png",
+  "image": "/products-webp/men/men-600.webp",
   "price": "₹ 449",
   "amazonUrl": "https://link.amazon/B01EsLcS3"
 },
@@ -818,7 +818,7 @@ const products = [
   "name": "Pink Starboy Style",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-pink.png",
+  "image": "/products-webp/men/men-pink.webp",
   "price": "₹ 479",
   "amazonUrl": "https://link.amazon/B0gFce6Mt"
 },
@@ -827,7 +827,7 @@ const products = [
   "name": "Green checked Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-878.png",
+  "image": "/products-webp/men/men-878.webp",
   "price": "₹ 460",
   "amazonUrl": "https://link.amazon/B0d1wl2qE"
 },
@@ -836,7 +836,7 @@ const products = [
   "name": "Brown checked Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-bro.png",
+  "image": "/products-webp/men/men-bro.webp",
   "price": "₹ 460",
   "amazonUrl": "https://link.amazon/B0bNrvDMf"
 },
@@ -845,7 +845,7 @@ const products = [
   "name": "Pink Striped Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-pin.png",
+  "image": "/products-webp/men/men-pin.webp",
   "price": "₹ 460",
   "amazonUrl": "https://link.amazon/B0a5URCa4"
 },
@@ -854,7 +854,7 @@ const products = [
   "name": "Green checked Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-che.png",
+  "image": "/products-webp/men/men-che.webp",
   "price": "₹ 460",
   "amazonUrl": "https://link.amazon/B02A4fGXB"
 },
@@ -863,7 +863,7 @@ const products = [
   "name": "Tan Striped Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-300.png",
+  "image": "/products-webp/men/men-300.webp",
   "price": "₹ 498",
   "amazonUrl": "https://link.amazon/B0iIrEICn"
 },
@@ -872,7 +872,7 @@ const products = [
   "name": "Cotton Linen Blend Casual Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-01.png",
+  "image": "/products-webp/men/men-01.webp",
   "price": "₹ 398",
   "amazonUrl": "https://link.amazon/B0gOFHldc"
 },
@@ -881,7 +881,7 @@ const products = [
   "name": "Striped Resort Camp Collar Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-bla.png",
+  "image": "/products-webp/men/men-bla.webp",
   "price": "₹ 499",
   "amazonUrl": "https://link.amazon/B02rNw8Lx"
 },
@@ -889,9 +889,8 @@ const products = [
   "id": 621,
   "name": "UNISEX-T shirt",
   "category": "both",
-  
   "subcategory": "t-shirts",
-  "image": "/products/men/men-t.png",
+  "image": "/products-webp/men/men-t.webp",
   "price": "₹ 499",
   "amazonUrl": "https://link.amazon/B03Rm9geD"
 },
@@ -900,7 +899,7 @@ const products = [
   "name": "UNISEX-T shirt",
   "category": "both",
   "subcategory": "t-shirts",
-  "image": "/products/men/men-papi.png",
+  "image": "/products-webp/men/men-papi.webp",
   "price": "₹ 479",
   "amazonUrl": "https://link.amazon/B03c07GoW"
 },
@@ -909,7 +908,7 @@ const products = [
   "name": "UNISEX-T shirt",
   "category": "both",
   "subcategory": "t-shirts",
-  "image": "/products/men/men-oli.png",
+  "image": "/products-webp/men/men-oli.webp",
   "price": "₹ 499",
   "amazonUrl": "https://link.amazon/B02y4V20u"
 },
@@ -918,7 +917,7 @@ const products = [
   "name": "UNISEX-T shirt",
   "category": "both",
   "subcategory": "t-shirts",
-  "image": "/products/men/men-sky.jpg",
+  "image": "/products-webp/men/men-sky.webp",
   "price": "₹ 448",
   "amazonUrl": "https://link.amazon/B07Jexp0D"
 },
@@ -927,7 +926,7 @@ const products = [
   "name": "UNISEX-T shirt",
   "category": "both",
   "subcategory": "t-shirts",
-  "image": "/products/men/men-soul.png",
+  "image": "/products-webp/men/men-soul.webp",
   "price": "₹ 371",
   "amazonUrl": "https://link.amazon/B04GSjAbw"
 },
@@ -936,7 +935,7 @@ const products = [
   "name": "UNISEX-T shirt",
   "category": "both",
   "subcategory": "t-shirts",
-  "image": "/products/men/men-yell.png",
+  "image": "/products-webp/men/men-yell.webp",
   "price": "₹ 448",
   "amazonUrl": "https://link.amazon/B05meAsYN"
 },
@@ -945,7 +944,7 @@ const products = [
   "name": "UNISEX-T shirt",
   "category": "both",
   "subcategory": "t-shirts",
-  "image": "/products/men/men-uni.png",
+  "image": "/products-webp/men/men-uni.webp",
   "price": "₹ 299",
   "amazonUrl": "https://link.amazon/B0iQs1dmO"
 },
@@ -954,7 +953,7 @@ const products = [
   "name": "UNISEX-T shirt",
   "category": "both",
   "subcategory": "t-shirts",
-  "image": "/products/men/men-dis.png",
+  "image": "/products-webp/men/men-dis.webp",
   "price": "₹ 489",
   "amazonUrl": "https://link.amazon/B0fXMKiJp"
 },
@@ -963,7 +962,7 @@ const products = [
   "name": "UNISEX-T shirt",
   "category": "both",
   "subcategory": "t-shirts",
-  "image": "/products/men/men-oo.png",
+  "image": "/products-webp/men/men-oo.webp",
   "price": "₹ 299",
   "amazonUrl": "https://link.amazon/B07laX40j"
 },
@@ -972,7 +971,7 @@ const products = [
   "name": "UNISEX-T shirt",
   "category": "both",
   "subcategory": "t-shirts",
-  "image": "/products/men/men-spa.png",
+  "image": "/products-webp/men/men-spa.webp",
   "price": "₹ 269",
   "amazonUrl": "https://link.amazon/B03ZIilqM"
 },
@@ -981,7 +980,7 @@ const products = [
   "name": "UNISEX-T shirt",
   "category": "both",
   "subcategory": "t-shirts",
-  "image": "/products/men/men-ja.png",
+  "image": "/products-webp/men/men-ja.webp",
   "price": "₹ 388",
   "amazonUrl": "https://link.amazon/B0aZn8dRs"
 },
@@ -990,7 +989,7 @@ const products = [
   "name": "UNISEX-T shirt",
   "category": "both",
   "subcategory": "t-shirts",
-  "image": "/products/men/men-roar.png",
+  "image": "/products-webp/men/men-roar.webp",
   "price": "₹ 269",
   "amazonUrl": "https://link.amazon/B09fPnkcz"
 },
@@ -999,7 +998,7 @@ const products = [
   "name": "UNISEX-T shirt",
   "category": "both",
   "subcategory": "t-shirts",
-  "image": "/products/men/men-ska.png",
+  "image": "/products-webp/men/men-ska.webp",
   "price": "₹ 339",
   "amazonUrl": "https://link.amazon/B01GeCY0i"
 },
@@ -1008,7 +1007,7 @@ const products = [
   "name": "UNISEX-T shirt",
   "category": "both",
   "subcategory": "t-shirts",
-  "image": "/products/men/men-redd.png",
+  "image": "/products-webp/men/men-redd.webp",
   "price": "₹ 339",
   "amazonUrl": "https://link.amazon/B0bOi6Fui"
 },
@@ -1017,7 +1016,7 @@ const products = [
   "name": "Minimal Casual Overshirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-0004 .png",
+  "image": "/products-webp/men/men-0004 .webp",
   "price": "₹ 678",
   "amazonUrl": "https://link.amazon/B09djlznJ"
 },
@@ -1026,7 +1025,7 @@ const products = [
   "name": "Slim Fit Everyday Casual Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-9090.png",
+  "image": "/products-webp/men/men-9090.webp",
   "price": "₹ 499",
   "amazonUrl": "https://link.amazon/B0gFNZqGf"
 },
@@ -1035,7 +1034,7 @@ const products = [
   "name": "Acid Wash Streetwear Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-blue.png",
+  "image": "/products-webp/men/men-blue.webp",
   "price": "₹ 454",
   "amazonUrl": "https://link.amazon/B0agQaYMH"
 },
@@ -1044,7 +1043,7 @@ const products = [
   "name": "Casual Utility Pocket Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-red.jpg",
+  "image": "/products-webp/men/men-red.webp",
   "price": "₹ 499",
   "amazonUrl": "https://link.amazon/B06ePRVCP"
 },
@@ -1053,7 +1052,7 @@ const products = [
   "name": "Vintage Oversized Washed Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-009.jpg",
+  "image": "/products-webp/men/men-009.webp",
   "price": "₹ 437",
   "amazonUrl": "https://link.amazon/B04jBusx0"
 },
@@ -1062,7 +1061,7 @@ const products = [
   "name": "Embroidered Casual Cotton Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-008.jpg",
+  "image": "/products-webp/men/men-008.webp",
   "price": "₹ 499",
   "amazonUrl": "https://link.amazon/B02ADWVge"
 },
@@ -1071,7 +1070,7 @@ const products = [
   "name": "Casual Suede Style Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-013.jpg",
+  "image": "/products-webp/men/men-013.webp",
   "price": "₹ 449",
   "amazonUrl": "https://link.amazon/B0epXwUlz"
 },
@@ -1080,7 +1079,7 @@ const products = [
   "name": "Casual Oversized Boxy Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-001.jpg",
+  "image": "/products-webp/men/men-001.webp",
   "price": "₹ 999",
   "amazonUrl": "https://link.amazon/B0g2COGjL"
 },
@@ -1089,7 +1088,7 @@ const products = [
   "name": "Heavyweight Graphic Drop-Shoulder Tee",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-002.jpg",
+  "image": "/products-webp/men/men-002.webp",
   "price": "₹ 1,599",
   "amazonUrl": "https://link.amazon/B06OU65QK"
 },
@@ -1098,7 +1097,7 @@ const products = [
   "name": "Relaxed Straight Fit Washed Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-004.jpg",
+  "image": "/products-webp/men/men-004.webp",
   "price": "₹ 899",
   "amazonUrl": "https://link.amazon/B0cWBYNcJ"
 },
@@ -1107,7 +1106,7 @@ const products = [
   "name": "Classic Corduroy Textured Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-003.jpg",
+  "image": "/products-webp/men/men-003.webp",
   "price": "₹ 999",
   "amazonUrl": "https://link.amazon/B006sWGt2"
 },
@@ -1116,7 +1115,7 @@ const products = [
   "name": "Textured Knit Casual Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-005.jpg",
+  "image": "/products-webp/men/men-005.webp",
   "price": "₹ 944",
   "amazonUrl": "https://link.amazon/B01amNbhl"
 },
@@ -1125,7 +1124,7 @@ const products = [
   "name": "Relaxed Wide-Fit Casual Shirt",
   "category": "men",
   "subcategory": "shirts",
-  "image": "/products/men/men-006.jpg",
+  "image": "/products-webp/men/men-006.webp",
   "price": "₹ 1,299",
   "amazonUrl": "https://link.amazon/B0bZStJak"
 },
@@ -1134,7 +1133,7 @@ const products = [
   "name": "Classic Textured Slim Fit Polo",
   "category": "men",
   "subcategory": "polo t-shirts",
-  "image": "/products/men/men-019.jpg",
+  "image": "/products-webp/men/men-019.webp",
   "price": "₹ 499",
   "amazonUrl": "https://link.amazon/B0e84hFbL"
 },
@@ -1143,7 +1142,7 @@ const products = [
   "name": "Premium Cotton Casual Polo",
   "category": "men",
   "subcategory": "polo t-shirts",
-  "image": "/products/men/men-020.jpg",
+  "image": "/products-webp/men/men-020.webp",
   "price": "₹ 298",
   "amazonUrl": "https://link.amazon/B053xVLUm"
 },
@@ -1152,7 +1151,7 @@ const products = [
   "name": "Relaxed Fit Contrast Polo Tee",
   "category": "men",
   "subcategory": "polo t-shirts",
-  "image": "/products/men/men-021.jpg",
+  "image": "/products-webp/men/men-021.webp",
   "price": "₹ 229",
   "amazonUrl": "https://link.amazon/B02xYA4dw"
 },
@@ -1161,7 +1160,7 @@ const products = [
   "name": "Minimal Ribbed Collar Polo",
   "category": "men",
   "subcategory": "polo t-shirts",
-  "image": "/products/men/men-022.jpg",
+  "image": "/products-webp/men/men-022.webp",
   "price": "₹ 284",
   "amazonUrl": "https://link.amazon/B0jcuF5Xq"
 },
@@ -1170,7 +1169,7 @@ const products = [
   "name": "Classic Striped Casual Polo",
   "category": "men",
   "subcategory": "polo t-shirts",
-  "image": "/products/men/men-023.jpg",
+  "image": "/products-webp/men/men-023.webp",
   "price": "₹ 286",
   "amazonUrl": "https://link.amazon/B081Oi40g"
 },
@@ -1179,7 +1178,7 @@ const products = [
   "name": "Relaxed Straight Fit Washed Jeans",
   "category": "men",
   "subcategory": "jeans",
-  "image": "/products/men/men-024.jpg",
+  "image": "/products-webp/men/men-024.webp",
   "price": "₹ 769",
   "amazonUrl": "https://link.amazon/B09ee54uS"
 },
@@ -1188,7 +1187,7 @@ const products = [
   "name": "Classic Slim Fit Stretch Jeans",
   "category": "men",
   "subcategory": "jeans",
-  "image": "/products/men/men-025.jpg",
+  "image": "/products-webp/men/men-025.webp",
   "price": "₹ 749",
   "amazonUrl": "https://link.amazon/B02327Ue1"
 },
@@ -1197,7 +1196,7 @@ const products = [
   "name": "Loose Fit Vintage Wash Jeans",
   "category": "men",
   "subcategory": "jeans",
-  "image": "/products/men/men-026.jpg",
+  "image": "/products-webp/men/men-026.webp",
   "price": "₹ 439",
   "amazonUrl": "https://link.amazon/B08EY4h1Y"
 },
@@ -1206,7 +1205,7 @@ const products = [
   "name": "Straight Leg Classic Denim Jeans",
   "category": "men",
   "subcategory": "jeans",
-  "image": "/products/men/men-027.jpg",
+  "image": "/products-webp/men/men-027.webp",
   "price": "₹ 439",
   "amazonUrl": "https://link.amazon/B01v4PTak"
 },
@@ -1215,7 +1214,7 @@ const products = [
   "name": "Wide-Leg Korean Fit Trousers",
   "category": "men",
   "subcategory": "korean trouser",
-  "image": "/products/men/men-028.jpg",
+  "image": "/products-webp/men/men-028.webp",
   "price": "₹ 599",
   "amazonUrl": "https://link.amazon/B0he8orLq"
 },
@@ -1224,7 +1223,7 @@ const products = [
   "name": "Relaxed Korean Style Trousers",
   "category": "men",
   "subcategory": "korean trouser",
-  "image": "/products/men/men-029.jpg",
+  "image": "/products-webp/men/men-029.webp",
   "price": "₹ 486",
   "amazonUrl": "https://link.amazon/B0hGN9jYL"
 },
@@ -1233,7 +1232,7 @@ const products = [
   "name": "Pleated Wide-Leg Korean Trousers",
   "category": "men",
   "subcategory": "korean trouser",
-  "image": "/products/men/men-030.jpg",
+  "image": "/products-webp/men/men-030.webp",
   "price": "₹ 486",
   "amazonUrl": "https://link.amazon/B03mqvxJm"
 },
@@ -1242,7 +1241,7 @@ const products = [
   "name": "Straight Fit Korean Casual Trousers",
   "category": "men",
   "subcategory": "korean trouser",
-  "image": "/products/men/men-030.jpg",
+  "image": "/products-webp/men/men-030.webp",
   "price": "₹ 599",
   "amazonUrl": "https://link.amazon/B05CY3LEy"
 },
@@ -1251,7 +1250,7 @@ const products = [
   "name": "Relaxed Wide Fit Korean Trousers",
   "category": "men",
   "subcategory": "korean trouser",
-  "image": "/products/men/men-032.jpg",
+  "image": "/products-webp/men/men-032.webp",
   "price": "₹ 599",
   "amazonUrl": "https://link.amazon/B08nQsjh3"
 },
@@ -1260,7 +1259,7 @@ const products = [
   "name": "Minimal Straight Fit Korean Trousers",
   "category": "men",
   "subcategory": "korean trouser",
-  "image": "/products/men/men-033.jpg",
+  "image": "/products-webp/men/men-033.webp",
   "price": "₹ 498",
   "amazonUrl": "https://link.amazon/B0ffoYRh7"
 },
@@ -1269,7 +1268,7 @@ const products = [
   "name": "Classic Relaxed Fit Denim Jeans",
   "category": "men",
   "subcategory": "jeans",
-  "image": "/products/men/men-034.jpg",
+  "image": "/products-webp/men/men-034.webp",
   "price": "₹ 419",
   "amazonUrl": "https://link.amazon/B0c5EeFuP"
 },
@@ -1278,7 +1277,7 @@ const products = [
   "name": "Classic Casual Bomber Jacket",
   "category": "men",
   "subcategory": "jackets",
-  "image": "/products/men/men-035.jpg",
+  "image": "/products-webp/men/men-035.webp",
   "price": "₹ 599",
   "amazonUrl": "https://link.amazon/B05kCS18r"
 },
@@ -1287,7 +1286,7 @@ const products = [
   "name": "Oversized Graphic Cotton T-Shirt",
   "category": "men",
   "subcategory": "T-shirts",
-  "image": "/products/men/men-036.jpg",
+  "image": "/products-webp/men/men-036.webp",
   "price": "₹ 299",
   "amazonUrl": "https://link.amazon/B0eXNaUrR"
 },
@@ -1296,7 +1295,7 @@ const products = [
   "name": "Minimal Streetwear Casual Sneakers",
   "category": "men",
   "subcategory": "shoes",
-  "image": "/products/men/men-sho.jpg",
+  "image": "/products-webp/men/men-sho.webp",
   "price": "₹ 510",
   "amazonUrl": "https://link.amazon/B00zbK4lu"
 },
@@ -1305,7 +1304,7 @@ const products = [
   "name": "Minimal Streetwear Casual Sneakers",
   "category": "men",
   "subcategory": "shoes",
-  "image": "/products/men/men-037.jpg",
+  "image": "/products-webp/men/men-037.webp",
   "price": "₹ 694",
   "amazonUrl": "https://link.amazon/B05J54XEw"
 },
@@ -1314,7 +1313,7 @@ const products = [
   "name": "Classic Low-Top Casual Sneakers",
   "category": "men",
   "subcategory": "shoes",
-  "image": "/products/men/men-038.jpg",
+  "image": "/products-webp/men/men-038.webp",
   "price": "₹ 3,370",
   "amazonUrl": "https://link.amazon/B0fXgs2g4"
 },
@@ -1323,7 +1322,7 @@ const products = [
   "name": "Everyday Lightweight Casual Shoes",
   "category": "men",
   "subcategory": "shoes",
-  "image": "/products/men/men-039.jpg",
+  "image": "/products-webp/men/men-039.webp",
   "price": "₹ 1,299",
   "amazonUrl": "https://link.amazon/B09d5FK0Q"
 },
@@ -1332,7 +1331,7 @@ const products = [
   "name": "Classic Minimal Analog Watch",
   "category": "men",
   "subcategory": "watch",
-  "image": "/products/men/men-040.jpg",
+  "image": "/products-webp/men/men-040.webp",
   "price": "₹ 3,995",
   "amazonUrl": "https://link.amazon/B0d5iahZb"
 },
@@ -1341,7 +1340,7 @@ const products = [
   "name": "Minimalist Stainless Steel Watch",
   "category": "men",
   "subcategory": "watch",
-  "image": "/products/men/men-041.jpg",
+  "image": "/products-webp/men/men-041.webp",
   "price": "₹ 1,893",
   "amazonUrl": "https://link.amazon/B04EbcTkU"
 },
@@ -1350,7 +1349,7 @@ const products = [
   "name": "Classic Polarized Frame Sunglasses",
   "category": "men",
   "subcategory": "coolers",
-  "image": "/products/men/men-042.jpg",
+  "image": "/products-webp/men/men-042.webp",
   "price": "₹ 409",
   "amazonUrl": "https://link.amazon/B04fby0Wg"
 }

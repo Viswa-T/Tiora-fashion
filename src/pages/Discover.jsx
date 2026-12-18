@@ -106,7 +106,7 @@ export default function Discover({ products = [], onNavigate }) {
           <div className="tiora-col-hero-card tiora-discover-hero-card">
             <div className="tiora-col-hero-bg">
               <img
-                src="/products/women/women-dis.png"
+                src="/products-webp/women/women-dis.webp"
                 alt="TIORA Fashion Discoveries"
                 className="tiora-col-hero-img"
                 style={{ objectPosition: 'center 20%' }}

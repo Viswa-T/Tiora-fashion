@@ -9,7 +9,7 @@ export default function MeeshoBanner({ category = 'women' }) {
   const isWomen = category === 'women';
   const url = isWomen ? MEESHO_URLS.women : MEESHO_URLS.men;
   const title = isWomen ? "EXPLORE WOMEN'S\nMEESHO COLLECTIONS" : "EXPLORE MEN'S\nMEESHO COLLECTIONS";
-  const image = isWomen ? '/products/women-cover.jpg' : '/products/men-cover.jpg';
+  const image = isWomen ? '/products-webp/women-cover.webp' : '/products-webp/men-cover.webp';
 
   return (
     <section className="tiora-meesho-banner" aria-label="Meesho Collection Promo">
@@ -19,8 +19,7 @@ export default function MeeshoBanner({ category = 'women' }) {
             src={image}
             alt={isWomen ? "Women's Meesho Collection" : "Men's Meesho Collection"}
             className="tiora-meesho-img"
-            loading="eager"
-            fetchpriority="high"
+            loading="lazy"
           />
           <div className="tiora-meesho-overlay" />
         </div>

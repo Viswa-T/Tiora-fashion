@@ -13,55 +13,55 @@ const WOMEN_CATEGORIES = [
     id: 'kurthi',
     label: 'Kurthi',
     subcategories: ['kurthi'],
-    image: '/products/women/women-co.png'
+    image: '/products-webp/women/women-co.webp'
   },
   {
     id: 'modern',
     label: 'Western',
     subcategories: ['western'],
-    image: '/products/women/women-hi.png'
+    image: '/products-webp/women/women-hi.webp'
   },
   {
     id: 'tops',
     label: 'Tops',
     subcategories: ['tops'],
-    image: '/products/women/women-002.jpg'
+    image: '/products-webp/women/women-002.webp'
   },
   {
     id: 'skirts',
     label: 'Skirts',
     subcategories: ['skirts'],
-    image: '/products/women/women-001.jpg'
+    image: '/products-webp/women/women-001.webp'
   },
   {
     id: 't-shirts',
     label: 'Unisex Tshirts',
     subcategories: ['T-shirts'],
-    image: '/products/men/men-036.jpg'
+    image: '/products-webp/men/men-036.webp'
   },
   {
     id: 'shirts',
     label: 'Shirts',
     subcategories: ['shirts'],
-    image: '/products/women/women-013.jpg'
+    image: '/products-webp/women/women-013.webp'
   },
   {
     id: 'jeans',
     label: 'Jeans',
     subcategories: ['jeans'],
-    image: '/products/women/women-011.jpg'
+    image: '/products-webp/women/women-011.webp'
   },
   {
     id: 'jackets',
     label: 'Jackets',
     subcategories: ['jackets'],
-    image: '/products/women/women-004.jpg'
+    image: '/products-webp/women/women-004.webp'
   },
   {
     id: 'pants',
     label: 'Pants',
     subcategories: ['pants'],
-    image: '/products/women/women-020.jpg'
+    image: '/products-webp/women/women-020.webp'
   }
 ];
 
@@ -71,49 +71,49 @@ const MEN_CATEGORIES = [
     id: 't-shirts',
     label: 'T-Shirts',
     subcategories: ['T-shirts', 'polo t-shirts'],
-    image: '/products/men/men-036.jpg'
+    image: '/products-webp/men/men-036.webp'
   },
   {
     id: 'shirts',
     label: 'Shirts',
     subcategories: ['shirts'],
-    image: '/products/men/men-001.jpg'
+    image: '/products-webp/men/men-001.webp'
   },
   {
     id: 'jeans',
     label: 'Jeans',
     subcategories: ['jeans'],
-    image: '/products/men/men-034.jpg'
+    image: '/products-webp/men/men-034.webp'
   },
   {
     id: 'trouser',
     label: 'Trousers',
     subcategories: ['korean trouser'],
-    image: '/products/men/men-032.jpg'
+    image: '/products-webp/men/men-032.webp'
   },
   {
     id: 'jackets',
     label: 'Outerwear',
     subcategories: ['jackets'],
-    image: '/products/men/men-035.jpg'
+    image: '/products-webp/men/men-035.webp'
   },
   {
     id: 'shoes',
     label: 'Shoes',
     subcategories: ['shoes'],
-    image: '/products/men/men-037.jpg'
+    image: '/products-webp/men/men-037.webp'
   },
   {
     id: 'watch',
     label: 'Watches',
     subcategories: ['watch'],
-    image: '/products/men/men-040.jpg'
+    image: '/products-webp/men/men-040.webp'
   },
   {
     id: 'coolers',
     label: 'Sunglasses',
     subcategories: ['coolers'],
-    image: '/products/men/men-042.jpg'
+    image: '/products-webp/men/men-042.webp'
   }
 ];
 
@@ -216,7 +216,7 @@ export default function CollectionPage({
           <div className="tiora-col-hero-card">
             <div className="tiora-col-hero-bg">
               <img
-                src={isWomen ? '/products/women/women-front.jpg' : '/products/men/men-front.jpg'}
+                src={isWomen ? '/products-webp/women/women-front.webp' : '/products-webp/men/men-front.webp'}
                 alt={isWomen ? "Women's Collection Cover" : "Men's Collection Cover"}
                 className="tiora-col-hero-img"
                 loading="eager"

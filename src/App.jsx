@@ -4,14 +4,16 @@ import Home from './pages/Home';
 import Women from './pages/Women';
 import Men from './pages/Men';
 import Discover from './pages/Discover';
+import SnowEffect from './components/SnowEffect';
 import { Analytics } from '@vercel/analytics/react';
+
 export default function App() {
   const getPath = () => {
-    // Support pathname or hash-based routing (#/women, #/men, #/discover)
     const hash = window.location.hash.replace(/^#/, '');
 
     if (hash === '/women' || hash === 'women') return '/women';
     if (hash === '/men' || hash === 'men') return '/men';
+
     if (
       hash === '/discover' ||
       hash === 'discover' ||
@@ -25,6 +27,7 @@ export default function App() {
 
     if (pathname.includes('/women')) return '/women';
     if (pathname.includes('/men')) return '/men';
+
     if (pathname.includes('/discover') || pathname.includes('/trending')) {
       return '/discover';
     }
@@ -55,8 +58,8 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  // Decide which page to display
   let page;
+
   if (currentPath === '/women') {
     page = <Women products={products} onNavigate={navigate} />;
   } else if (currentPath === '/men') {
@@ -69,7 +72,10 @@ export default function App() {
 
   return (
     <>
+      <SnowEffect />
+
       {page}
+
       <Analytics />
     </>
   );

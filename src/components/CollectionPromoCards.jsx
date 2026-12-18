@@ -29,10 +29,10 @@ export default function CollectionPromoCards({ onNavigate }) {
       >
         <div className="tiora-promo-bg-wrap">
           <img
-            src="/products/women-cover.jpg"
+            src="/products-webp/women-cover.webp"
             alt="Women's Collection"
             className="tiora-promo-img"
-            loading="eager"
+            loading="lazy"
             fetchpriority="high"
           />
           <div className="tiora-promo-overlay" />
@@ -74,7 +74,7 @@ export default function CollectionPromoCards({ onNavigate }) {
       >
         <div className="tiora-promo-bg-wrap">
           <img
-            src="/products/men-cover.jpg"
+            src="/products-webp/men-cover.webp"
             alt="Men's Collection"
             className="tiora-promo-img"
             loading="eager"

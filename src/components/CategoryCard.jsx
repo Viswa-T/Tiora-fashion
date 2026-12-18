@@ -22,8 +22,7 @@ export default function CategoryCard({ title, image, path, onNavigate }) {
         src={image}
         alt={title}
         className="tiora-category-image"
-        loading="eager"
-        fetchpriority="high"
+        loading="lazy"
         onError={(e) => {
           // fallback in case of missing image
           e.currentTarget.src = title.toLowerCase().includes('women')
